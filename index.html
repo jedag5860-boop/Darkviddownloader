@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkVid Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DarkVid <span>Downloader</span></h1>
+        <p>Ekstrak video dari TikTok, YouTube, IG, FB. Masukkan link di bawah.</p>
+        <form id="downloadForm">
+            <input type="url" id="videoLink" placeholder="Tempel link video di sini..." required>
+            <button type="submit" id="submitBtn">Ekstrak Video</button>
+        </form>
+        <div id="loading" class="hidden">Memproses link... Tunggu sebentar.</div>
+        <div id="result" class="hidden">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
